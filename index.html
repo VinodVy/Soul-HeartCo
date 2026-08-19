@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Soul & Heart Co. – Jewellery</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #faf7f2;
+            color: #333;
+        }
+
+        header {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            background: rgba(0,0,0,0.4);
+            padding: 20px 40px;
+            border-radius: 8px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 50px 0 20px;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            padding: 0 40px 60px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product-card h3 {
+            margin: 10px 0 5px;
+            font-size: 20px;
+        }
+
+        .product-card p {
+            margin: 5px 0;
+            color: #777;
+        }
+
+        .product-card button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            background: #111;
+            color: #ccc;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>The Soul & Heart Co.</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Handcrafted Jewellery With Soul</h2>
+</div>
+
+<h2 class="section-title" id="shop">Our Collection</h2>
+
+<div class="products">
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="Gold Necklace">
+        <h3>Aurora Gold Necklace</h3>
+        <p>£120 • 18k Gold Vermeil</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="Silver Ring">
+        <h3>Luna Silver Ring</h3>
+        <p>£85 • Sterling Silver</p>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1520962918287-7448c1ee9551?auto=format&fit=crop&w=800&q=80" alt="Bracelet">
+        <h3>Celeste Bracelet</h3>
+        <p>£95 • Gold Plated</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<footer id="contact">
+    <p>Contact: hello@soulandheartco.com</p>
+    <p>Instagram: @soulandheartco</p>
+    <p>© 2026 The Soul & Heart Co.</p>
+</footer>
+
+</body>
+</html>
